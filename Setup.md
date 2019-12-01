@@ -4,4 +4,5 @@
 ## Explanation
 
 **Emulator** Herewith you link to the DeSmuME emulator.
+
 **Timeout (milliseconds)** This describes how long the plugin should wait until DeSmuME is ready.
